@@ -7,8 +7,5 @@ elif oper == "-":
 	print('Результат:', a-b)
 elif oper == "*":
 	print('Результат:', a*b)
-elif operation == "/":
-	print("Результат:", a / b)
 else:
 	print('Неизвестная операция')
-
