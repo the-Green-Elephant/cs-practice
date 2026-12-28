@@ -11,7 +11,7 @@ def parse_event(line: str) -> dict:
 	if not message.strip():
 		raise ValueError("Пустое сообщение")
 
-	return {"time": time, "level": level, "message": message}
+	return {"time": time, "level": level, "message": message.strip()}	
 
 def count_levels(lines) -> dict:
 	counts = {}
@@ -64,3 +64,4 @@ def format_report(counts: dict, errors: list) -> str:
         lines.append(f"- {message} — {count}")
 
     return "\n".join(lines) + "\n"
+
