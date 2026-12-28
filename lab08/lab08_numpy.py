@@ -52,3 +52,33 @@ print("shape:", fragment.shape)
 print("Правый нижний угол:", corner)
 print("shape:", corner.shape)
 
+vector = np.array([10, 20, 30, 40, 50])
+vector[1:4] = 0
+print("vector:", vector)
+
+small_matrix = np.arange(1, 10).reshape(3, 3)
+small_matrix[0, :] = -1
+small_matrix[1:, 1:] = 9
+print("small_matrix:", small_matrix)
+
+# copy() создаёт отдельный массив, чтобы изменения не затронули hours.
+changed_hours = hours.copy()
+changed_hours[2:5] = 99
+changed_hours[::2] = -1
+print("changed_hours:", changed_hours)
+print("Исходный hours:", hours)
+
+changed_matrix = matrix.copy()
+changed_matrix[1, :] = 0
+changed_matrix[:, -1] = -1
+changed_matrix[1:4, 1:4] = 100
+print("changed_matrix:", changed_matrix)
+print("Исходная matrix:", matrix)
+
+numbers = np.arange(12)
+# 3 * 4 = 12, поэтому форма подходит. Для (5, 3) нужно 15 элементов.
+table = numbers.reshape(3, 4)
+transposed = table.T
+print("numbers shape:", numbers.shape)
+print("table shape:", table.shape)
+print("transposed shape:", transposed.shape)
